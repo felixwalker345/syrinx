@@ -41,7 +41,7 @@ The pipeline and web app are independent — the pipeline runs standalone, and t
 
 ```bash
 git clone https://github.com/felixwalker345/syrinx.git
-cd Syrinx
+cd syrinx
 pip install -r requirements.txt
 python run_pipeline.py --config config.yaml
 ```
